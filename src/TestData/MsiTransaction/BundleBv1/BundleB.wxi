@@ -11,7 +11,6 @@
     <Variable Name="TestGroupName" Value="$(var.TestGroupName)" />
 
     <Chain>
-      <PackageGroupRef Id="TestBA" />
       <PackageGroupRef Id="BundlePackages" />
     </Chain>
   </Bundle>
